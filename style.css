@@ -1,0 +1,12 @@
+.dropdown-toggle::after {
+  display: none;
+}
+.navbar{
+    background-color: white;
+}
+.nav-item{
+    font-family: "Noto Sans", sans-serif;
+}
+.nav-link:hover{
+    color: purple;
+}
